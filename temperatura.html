@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA Insight Weather</title>
+    <link rel="stylesheet" type="text/css" href="Styles/stylesTemperatura.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="temperatura.html">Temperatura</a>
+    </div>
+
+    <div class="container">
+        <h1>NASA Insight Weather</h1>
+        <button onclick="fetchMarsWeather()">Get Mars Weather</button>
+
+        <!-- Table para datos de Temperatura -->
+
+        <table id="weatherTable">
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Sol</th>
+                    <th>Temperature (C)</th>
+                    <th>Wind Speed (m/s)</th>
+                    <th>Pressure (Pa)</th>
+                </tr>
+            </thead>
+            <tbody id="weatherData"></tbody>
+        </table>
+
+        <p class="error" id="error-message"></p>
+    </div>
+
+    <!-- Scripts -->
+
+    <script src="Scripts/scriptTemperatura.js"></script>
+</body>
+
+</html>

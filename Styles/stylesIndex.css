@@ -1,0 +1,265 @@
+/* General Body Styles */
+body {
+    font-family: 'Orbitron', sans-serif; /* Fuente futurista */
+    background-color: #000; /* Fondo negro simula el espacio */
+    color: #fff; /* Contraste para visibilidad */
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* Evitar desplazamiento horizontal */
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(90deg, #0b3d91, #1e90ff); /* Gradiente azul inspirado en NASA */
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-size: 18px;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    padding: 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #ffdd57; /* Efecto de hover amarillo estilo "luz espacial" */
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e90ff;
+    color: #fff;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    font-size: 14px;
+}
+
+/* Efecto Glow */
+@keyframes glow {
+    0% { text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #00ffff; }
+    50% { text-shadow: 0 0 20px #1e90ff, 0 0 30px #1e90ff, 0 0 40px #1e90ff; }
+    100% { text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #00ffff; }
+}
+
+/* Títulos Principales */
+h1 {
+    text-align: center;
+    font-size: 48px;
+    margin-top: 30px;
+    animation: glow 2s infinite alternate; /* Efecto de brillo intermitente */
+    letter-spacing: 3px; /* Espaciado para un efecto futurista */
+}
+
+/* Contenedor para APOD (Astronomy Picture of the Day) */
+.apod-container {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.1); /* Fondo semitransparente */
+    border-radius: 20px;
+    border: 1px solid #1e90ff;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.6); /* Efecto de sombra espacial */
+}
+
+/* Subtítulos */
+h2 {
+    font-size: 30px;
+    color: #00ffff; /* Azul celeste */
+    margin-top: 20px;
+}
+
+/* Párrafos */
+p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #ddd; /* Color gris claro */
+    margin-bottom: 30px;
+}
+
+/* Imágenes y Videos */
+img, iframe {
+    width: 100%;
+    height: 450px;
+    border-radius: 20px;
+    object-fit: cover; /* Asegura que las imágenes se adapten al contenedor */
+    box-shadow: 0 0 15px rgba(30, 144, 255, 0.6); /* Sombra azulada */
+    transition: transform 0.5s ease;
+}
+
+img:hover, iframe:hover {
+    transform: scale(1.05); /* Efecto de aumento al pasar el ratón */
+}
+
+
+/* Fondo de Estrellas Animado */
+.stars {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: transparent; /* Fondo invisible para no interferir */
+    z-index: -1;
+}
+
+.star {
+    position: absolute;
+    background-color: white; /* Estrellas blancas */
+    width: 2px;
+    height: 2px;
+    border-radius: 50%;
+    animation: twinkle 3s infinite ease-in-out; /* Efecto de parpadeo */
+}
+
+@keyframes twinkle {
+    0%, 100% { opacity: 0.3; } /* Variación de opacidad para el parpadeo */
+    50% { opacity: 1; }
+}
+
+/* Duraciones diferentes para variación del parpadeo */
+.star:nth-child(odd) { animation-duration: 2s; }
+.star:nth-child(even) { animation-duration: 4s; }
+
+/* Posiciones aleatorias de las estrellas */
+.star:nth-child(1) { top: 10%; left: 20%; }
+.star:nth-child(2) { top: 30%; left: 50%; }
+.star:nth-child(3) { top: 50%; left: 30%; }
+.star:nth-child(4) { top: 70%; left: 80%; }
+.star:nth-child(5) { top: 90%; left: 20%; }
+.star:nth-child(6) { top: 40%; left: 60%; }
+.star:nth-child(7) { top: 80%; left: 90%; }
+.star:nth-child(8) { top: 60%; left: 10%; }
+
+.container {
+    max-width: 1200px;
+    margin: 100px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+}
+
+.search-bar {
+    margin: 20px 0;
+}
+
+.search-bar input {
+    padding: 10px;
+    width: 60%;
+    border: 2px solid #ffcc00;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.search-bar button {
+    padding: 10px 20px;
+    background-color: #ffcc00;
+    color: #003366;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.search-bar button:hover {
+    background-color: #ffdd33;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* Modal para mostrar Imagen */
+
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 999; 
+    padding-top: 60px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    max-width: 80%;
+    max-height: 80%;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover, .close:focus {
+    color: #e00909;
+    text-decoration: none;
+    cursor: pointer;
+}
+/* Adaptación para pantallas pequeñas */
+@media (max-width: auto) {
+    .contenedor {
+        padding: 10px;
+    }
+}
+

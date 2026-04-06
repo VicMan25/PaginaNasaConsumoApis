@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0a0a23;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(90deg, #0b3d91, #1e90ff); /* Gradiente azul inspirado en NASA */
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-size: 18px;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    padding: 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #ffdd57; /* Efecto de hover amarillo estilo "luz espacial" */
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e90ff;
+    color: #fff;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 100px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #ffcc00;
+}
+
+/* Table Datos Temperatura */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #003366;
+    color: white;
+}
+
+.error {
+    color: red;
+    margin-top: 20px;
+}
